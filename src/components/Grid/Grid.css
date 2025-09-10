@@ -1,0 +1,26 @@
+.grid{
+    display: flex;
+    height: 370px;
+    width: 500px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap :1.2rem;
+    
+}
+.highlight{
+    color: azure;
+}
+.reset{
+    background-color: var(--resetGreen);
+    color: white;
+    padding: 4px;
+    border-radius: 8px;
+    font-size: 20px;
+    border: 1px solid rgb(219, 212, 171);
+}
+.resultGame{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+}

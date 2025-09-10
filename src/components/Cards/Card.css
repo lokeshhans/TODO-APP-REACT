@@ -1,0 +1,11 @@
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    height: 120px;
+    width: 120px;
+    border-radius: 20%;
+    background-color: var(--yellow);
+    flex-basis: 30%;
+}
